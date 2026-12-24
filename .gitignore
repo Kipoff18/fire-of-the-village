@@ -1,0 +1,9 @@
+node_modules/
+data/
+.DS_Store
+android/
+ios/
+.idea/
+*.log
+dist/
+.capacitor/

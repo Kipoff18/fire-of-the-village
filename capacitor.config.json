@@ -1,0 +1,8 @@
+{
+  "appId": "com.friends.ognische",
+  "appName": "Огнище",
+  "webDir": "client",
+  "server": {
+    "androidScheme": "https"
+  }
+}
